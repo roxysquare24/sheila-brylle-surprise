@@ -5,10 +5,32 @@
 
     <style>
 
-        body{
-            margin:0;
-            font-family:Georgia, serif;
-            background:#DDE5D6;
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: #DDE5D6;
+        }
+
+        section {
+            width: 100%;
+            max-width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        img {
+            max-width: 100%;
         }
 
         .hero{
@@ -19,8 +41,10 @@
             background-position:center;
 
             display:flex;
-            justify-content:flex-start;
+            justify-content:center;
             align-items:center;
+            width:100%;
+            margin:0 auto;
 
             text-align:center;
             color:#5E7059;
@@ -29,7 +53,9 @@
         .overlay{
             background:#DDE5D6;
             width:100%;
+            max-width:100%;
             height:100%;
+            margin:0 auto;
 
             display:flex;
             justify-content:center;
@@ -78,9 +104,13 @@
         }
 
     .our-story{
+    width:100%;
+    max-width:100%;
+    margin:0 auto;
     background:#DDE5D6;
     padding:120px 30px 80px;
     text-align:center;
+    box-sizing:border-box;
 }
 
 .our-story h2{
@@ -128,6 +158,9 @@
     flex-direction:column;
     align-items:center;
     text-align:center;
+    width:100%;
+    max-width:100%;
+    margin:0 auto;
 }
 
 .hero-content{
@@ -314,6 +347,59 @@
     color: #5E7059;
 }
 
+.entourage-intro {
+    max-width: 620px;
+    margin: 0 auto 35px;
+    color: #77796F;
+    font-size: 14px;
+    line-height: 1.8;
+    letter-spacing: 1px;
+}
+
+.entourage-grid {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.entourage-card {
+    min-width: 0;
+    padding: 24px 16px;
+    background: #E2E8D9;
+    border: 1px solid #C8CEBA;
+    border-radius: 5px;
+}
+
+.entourage-card h3 {
+    margin: 0 0 15px;
+    color: #5E7059;
+    font-family: 'Great Vibes', cursive;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.entourage-card p {
+    margin: 8px 0;
+    color: #62695C;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    line-height: 1.6;
+    letter-spacing: .5px;
+}
+
+.entourage-card .role-note {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #858779;
+}
+
+.entourage-card.full-width {
+    grid-column: 1 / -1;
+}
+
 /* ===== WEDDING GIFT SECTION ===== */
 
 .gift-section {
@@ -341,9 +427,57 @@
     border-radius: 5px;
 }
 
+.gift-option h3 {
+    margin: 0 0 12px;
+    color: #5E7059;
+    font-size: 19px;
+}
+
+.gift-option p {
+    margin: 8px 0;
+    font-size: 13px;
+    line-height: 1.6;
+    letter-spacing: 1px;
+    color: #62695C;
+}
+
+.gift-qr {
+    display: block;
+    width: min(100%, 250px);
+    height: auto;
+    margin: 15px auto 5px;
+    padding: 10px;
+    background: #FFFFFF;
+    border: 1px solid #E5E5E5;
+    border-radius: 4px;
+}
+
 /* ===== MOBILE RESPONSIVE ===== */
 
 @media (max-width: 600px) {
+
+    h1 {
+        font-size: clamp(46px, 12vw, 72px);
+        overflow-wrap: anywhere;
+    }
+
+    .our-story {
+        padding: 75px 18px 55px;
+    }
+
+    .our-story h2 {
+        font-size: 48px;
+    }
+
+    .story-block h3 {
+        font-size: 32px;
+    }
+
+    .story-block p,
+    .story-intro {
+        font-size: 16px;
+        letter-spacing: .5px;
+    }
 
     .section-heading {
         font-size: 43px;
@@ -359,6 +493,15 @@
     .sponsors-list {
         grid-template-columns: 1fr;
         gap: 10px;
+    }
+
+    .entourage-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .entourage-card.full-width {
+        grid-column: auto;
     }
 
     .details-card {
@@ -377,6 +520,7 @@
 .sponsors-section,
 .entourage-section,
 .gift-section {
+    display: block;
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
@@ -462,6 +606,8 @@
 <audio id="ourSong">
 
     <source src="music/the-gift.mp3" type="audio/mpeg">
+
+</audio>
 
 </div>
 
@@ -611,6 +757,79 @@
 </section>
 
 
+<!-- ===== WEDDING ENTOURAGE ===== -->
+
+<section class="entourage-section">
+
+    <h2 class="section-heading">Our Wedding Entourage</h2>
+    <p class="entourage-intro">
+        With the love and support of our family and friends,
+        we are blessed to have you be part of our special day.
+    </p>
+
+    <div class="entourage-grid">
+
+        <div class="entourage-card">
+            <h3>Parents of the Bride</h3>
+            <p>Roger Baldo</p>
+            <p>Elisa Baldo</p>
+        </div>
+
+        <div class="entourage-card">
+            <h3>Parents of the Groom</h3>
+            <p>Sansen Oclarit</p>
+            <p>Rochille Oclarit</p>
+        </div>
+
+        <div class="entourage-card">
+            <h3>Maid of Honor</h3>
+            <p>Angel Rose Baldo</p>
+        </div>
+
+        <div class="entourage-card">
+            <h3>Best Man</h3>
+            <p>Reyjim Oclaret</p>
+        </div>
+
+        <div class="entourage-card">
+            <h3>Bridesmaids</h3>
+            <p>Keisha Cena</p>
+            <p>Navey Swayme Guibone</p>
+            <p>Jellimie Guibone</p>
+            <p>Regene Baldo</p>
+        </div>
+
+        <div class="entourage-card">
+            <h3>Groomsmen</h3>
+            <p>Sen Oclarit</p>
+            <p>Jec Oclarit</p>
+            <p>Ken Oclarit</p>
+            <p>Jed Oclarit</p>
+        </div>
+
+        <div class="entourage-card">
+            <h3>Flower Girls</h3>
+            <p>Rhezylan Cabunoc</p>
+            <p>Haejhea Faith Cabunoc</p>
+            <p>Shovee Ann Gambuta</p>
+            <p>Eunice Avery Baldo</p>
+        </div>
+
+        <div class="entourage-card">
+            <h3>Bearers</h3>
+            <p>Lliam Caleb Cena</p>
+            <p class="role-note">Bible Bearer</p>
+            <p>Isaiah Ezekiel Cena</p>
+            <p class="role-note">Coin Bearer</p>
+            <p>Dwayne Cena</p>
+            <p class="role-note">Ring Bearer</p>
+        </div>
+
+    </div>
+
+</section>
+
+
 <!-- ===== WEDDING GIFT ===== -->
 
 <section class="gift-section">
@@ -642,13 +861,20 @@
     </div>
 
     <div class="gift-option">
-        <h3>♡ Bank Transfer</h3>
-        <p>Account details to follow.</p>
+        <h3>♡ MariBank / Bank Transfer</h3>
+        <p>Scan the QR code below to send your gift.</p>
+        <img class="gift-qr" src="images/maribank-qr.jpg"
+             alt="MariBank InstaPay QR code">
+        <p>Account name: Brylle Jhon Oclaret</p>
+        <p>Account ending: 7176</p>
     </div>
 
     <div class="gift-option">
         <h3>♡ GCash</h3>
-        <p>Account details to follow.</p>
+        <p>Scan the QR code below to send your gift.</p>
+        <img class="gift-qr" src="images/gcash-qr.jpg"
+             alt="GCash InstaPay QR code">
+        <p>Transfer fees may apply.</p>
     </div>
 
 </section>
