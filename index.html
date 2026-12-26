@@ -8,7 +8,42 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
 
+
 <style>
+/* ===== S&B MONOGRAM REVEAL ===== */
+
+.monogram-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: #E2E8D9;
+    opacity: 0;
+    transition: opacity 1s ease;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+.monogram-screen.show {
+    display: flex;
+    opacity: 1;
+}
+
+.monogram-screen.fade-out {
+    opacity: 0;
+    transition: opacity 1.2s ease-in-out;
+}
+
+.monogram-screen img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    object-fit: cover;
+    display: block;
+}
 
 body{
     margin:0;
@@ -123,15 +158,31 @@ h1{
 
 <script>
 
-function openInvitation(event){
-
+function openInvitation(event) {
     event.preventDefault();
 
-    document.querySelector(".container")
-        .classList.add("fade-out");
+    const container = document.querySelector(".container");
+    const reveal = document.querySelector(".monogram-screen");
+
+    container.classList.add("fade-out");
+
+    setTimeout(() => {
+        container.style.display = "none";
+        reveal.style.display = "flex";
+
+        setTimeout(() => {
+            reveal.classList.add("show");
+        }, 50);
+
+        setTimeout(() => {
+    reveal.classList.add("fade-out");
 
     setTimeout(() => {
         window.location.href = "wedding.html";
+    }, 1200);
+
+}, 3000);
+
     }, 1000);
 }
 
@@ -166,6 +217,11 @@ function openInvitation(event){
     </div>
 </a>
 
+</div>
+<!-- S&B MONOGRAM REVEAL -->
+<div class="monogram-screen">
+    <img src="images/sb-monogram-portrait.png"
+         alt="Shiela Mae and Brylle Jhon wedding monogram">
 </div>
 
 </body>
