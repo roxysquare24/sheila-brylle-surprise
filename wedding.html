@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shiela Mae & Brylle Jhon</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family:Georgia, serif;
+            background:#DDE5D6;
+        }
+
+        .hero{
+            height:100vh;
+            /* background-image:url("images/hero.png"); */
+            background-size:contain;
+            background-repeat:no-repeat;
+            background-position:center;
+
+            display:flex;
+            justify-content:flex-start;
+            align-items:center;
+
+            text-align:center;
+            color:#5E7059;
+        }
+
+        .overlay{
+            background:#DDE5D6;
+            width:100%;
+            height:100%;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            padding:20px;
+            box-sizing:border-box;
+        }
+
+        h1{
+            font-family:'Cormorant Garamond', serif;
+            font-size:105px;
+            line-height:0.9;
+            margin:0 0 10px 0;
+            font-weight:600;
+        }
+
+        .hero-text p:first-of-type{
+        font-size:30px;
+        letter-spacing:3px;
+        text-transform:uppercase;
+        margin-bottom:10px;
+      }
+
+        .hero-text p:last-of-type{
+        font-size:24px;
+        letter-spacing:3px;
+        margin-top:0;
+    }
+
+        button{
+    background:#5E7059;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:30px;
+    font-size:14px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-top:15px;
+}
+
+        p{
+            font-size:22px;
+            letter-spacing:4px;
+        }
+
+    .our-story{
+    background:#DDE5D6;
+    padding:120px 30px 80px;
+    text-align:center;
+}
+
+.our-story h2{
+    font-size:80px;
+    color:#5E7059;
+    margin-bottom:20px;
+}
+
+.story-intro{
+    max-width:800px;
+    margin:0 auto;
+    color:#6A6A6A;
+    font-size:22px;
+    letter-spacing:1px;
+}
+
+.story-block{
+    max-width:900px;
+    margin:50px auto 0;
+}
+
+.story-block img{
+    width:90%;
+    max-width:650px;
+    border-radius:20px;
+    display:block;
+    margin:0 auto 25px;
+}
+
+.story-block h3{
+    font-size:48px;
+    color:#5E7059;
+    margin-bottom:20px;
+}
+
+.story-block p{
+    max-width:700px;
+    margin:0 auto;
+    line-height:1.8;
+    letter-spacing:1px;
+}
+
+.hero-content{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-photo{
+    margin-top:25px;
+}
+
+.song-section{
+    margin:30px 0;
+}
+
+.song-section h4{
+    font-size:28px;
+    color:#5E7059;
+    margin-bottom:5px;
+}
+
+.song-title{
+    font-size:18px;
+    letter-spacing:1px;
+    color:#7A7A7A;
+}
+
+.vinyl-record{
+    width:280px;
+    height:280px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(circle,
+    #444 0%,
+    #222 45%,
+    #111 70%,
+    #000 100%);
+
+    margin:25px auto;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+    position:relative;
+}
+
+.vinyl-record img{
+    width:140px;
+    height:140px;
+
+    border-radius:50%;
+    object-fit:cover;
+
+    border:5px solid #DDE5D6;
+}
+
+.play-song-btn{
+    background:#5E7059;
+    color:white;
+    border:none;
+    border-radius:30px;
+    padding:12px 25px;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:15px;
+    letter-spacing:1px;
+}
+
+.play-song-btn:hover{
+    background:#4d5d49;
+}
+
+.spinning{
+    animation:spinRecord 4s linear infinite;
+}
+
+@keyframes spinRecord{
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+/* ===== WEDDING DETAILS ===== */
+
+.wedding-details {
+    background: #F5F1EA;
+    padding: 75px 20px;
+    text-align: center;
+    color: #5E7059;
+}
+
+.section-heading {
+    font-family: 'Great Vibes', cursive;
+    font-size: 52px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+}
+
+.details-card {
+    max-width: 520px;
+    margin: 20px auto;
+    padding: 35px 22px;
+    background: #E2E8D9;
+    border: 1px solid #C8CEBA;
+    border-radius: 5px;
+}
+
+.details-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.details-card h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin: 10px 0;
+    color: #5E7059;
+}
+
+.details-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #62695C;
+}
+
+.details-date {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+/* ===== PRINCIPAL SPONSORS ===== */
+
+.sponsors-section {
+    background: #DDE5D6;
+    padding: 75px 0px;
+    text-align: center;
+    color: #5E7059;
+}
+
+.sponsors-list {
+    max-width: 650px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.sponsor-name {
+    background: #F5F1EA;
+    padding: 18px 10px;
+    border-radius: 4px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    color: #5E7059;
+}
+
+/* ===== WEDDING ENTOURAGE ===== */
+
+.entourage-section {
+    background: #F5F1EA;
+    padding: 75px 20px;
+    text-align: center;
+    color: #5E7059;
+}
+
+/* ===== WEDDING GIFT SECTION ===== */
+
+.gift-section {
+    background: #E2E8D9;
+    padding: 75px 25px;
+    text-align: center;
+    color: #5E7059;
+}
+
+.gift-message {
+    max-width: 650px;
+    margin: 30px auto;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 2;
+    color: #62695C;
+}
+
+.gift-option {
+    max-width: 420px;
+    margin: 15px auto;
+    padding: 20px;
+    background: #F5F1EA;
+    border: 1px solid #C8CEBA;
+    border-radius: 5px;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 600px) {
+
+    .section-heading {
+        font-size: 43px;
+    }
+
+    .wedding-details,
+    .sponsors-section,
+    .entourage-section,
+    .gift-section {
+        padding: 55px 18px;
+    }
+
+    .sponsors-list {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .details-card {
+        padding: 28px 18px;
+    }
+
+    .gift-message {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+}
+
+/* ===== CENTER ALL NEW SECTIONS ===== */
+
+.wedding-details,
+.sponsors-section,
+.entourage-section,
+.gift-section {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+    </style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<section class="hero">
+
+    <div class="overlay">
+
+        <div class="hero-content">
+
+            <div class="hero-text">
+
+                <h1>
+                    Shiela Mae
+                    <br>
+                    &
+                    <br>
+                    Brylle Jhon
+                </h1>
+
+                <p>
+                    We're Getting Married
+                </p>
+
+                <p>
+                    January 16, 2027
+                </p>
+
+            </div>
+
+            <div class="hero-photo">
+
+                <img src="images/hero.png" alt="Shiela Mae & Brylle Jhon">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="our-story">
+
+    <h2>Our Story</h2>
+
+    <p class="story-intro">
+        Every love story is beautiful, but ours is our favorite.
+    </p>
+
+    <div class="song-section">
+
+    <h4>♫ Our Song</h4>
+
+    <div class="vinyl-record">
+
+        <img src="images/hero.png" alt="Our Song">
+
+    </div>
+
+    <p class="song-title">
+        The Gift - Jim Brickman
+    </p>
+
+    <button class="play-song-btn" onclick="toggleSong()">
+    ▶ Play Our Song
+</button>
+
+<audio id="ourSong">
+
+    <source src="music/the-gift.mp3" type="audio/mpeg">
+
+</div>
+
+    <div class="story-block">
+
+        <img src="images/story-01-beginning.png" alt="The Beginning">
+
+        <h3>The Beginning</h3>
+
+        <p>
+            What started as simple visits to her home slowly became the beginning of something beautiful.
+        </p>
+
+    </div>
+
+    <div class="story-block">
+
+        <img src="images/story-02-first-date.png" alt="The First Date">
+
+        <h3>The First Date</h3>
+
+        <p>
+            No fancy restaurants. No expensive plans. Just kwek-kwek, mango shake, and time spent together at The Bay. Some of the best memories came from the simplest moments.
+        </p>
+
+    </div>
+
+    <div class="story-block">
+
+        <img src="images/story-03-simple-days.png" alt="Simple Days">
+
+        <h3>Simple Days</h3>
+
+        <p>
+            He often visited her home, bringing tamban to grill and bananas to share. Neither of them needed grand gestures. They simply enjoyed spending time together and finding happiness in life's simplest moments.
+        </p>
+
+    </div>
+
+    <div class="story-block">
+
+        <img src="images/story-04-first-adventure.png" alt="First Adventure">
+
+        <h3>First Adventure</h3>
+
+        <p>
+            Sometimes the best trips are the ones that were never planned. A simple "Tara, laag ta" became one of the most unforgettable adventures they shared together.
+        </p>
+
+    </div>
+
+    <div class="story-block">
+
+        <img src="images/story-05-long-distance.png" alt="Long Distance">
+
+        <h3>Long Distance</h3>
+
+        <p>
+            Much of their story was written through distance. Through calls, messages, patience, and trust, they continued choosing each other every single day.
+        </p>
+
+    </div>
+
+    <div class="story-block">
+
+        <img src="images/story-06-our-little-family.png" alt="Our Little Family">
+
+        <h3>Our Little Family</h3>
+
+        <p>
+            Along the way, life blessed them with their greatest adventure yet. Their love grew into a beautiful family, making every sacrifice and every journey worthwhile.
+        </p>
+
+    </div>
+
+    <div class="story-block">
+
+        <img src="images/story-07-the-next-chapter.png" alt="The Next Chapter">
+
+        <h3>The Next Chapter</h3>
+
+        <p>
+            After every conversation, every journey, every sacrifice, and every mile apart, they are now preparing to begin forever together.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ===== WEDDING DETAILS ===== -->
+
+<section class="wedding-details">
+
+    <h2 class="section-heading">The Wedding Day</h2>
+
+    <p class="section-subtitle">A Day to Remember</p>
+
+    <div class="details-date">
+        January 16, 2027
+    </div>
+
+    <div class="details-card">
+        <div class="details-icon">♡</div>
+        <h3>The Ceremony</h3>
+        <p>
+            Sacred Heart of Jesus Parish<br>
+            Anakan, Gingoog City
+        </p>
+        <p><strong>8:00 AM</strong></p>
+    </div>
+
+    <div class="details-card">
+        <div class="details-icon">♡</div>
+        <h3>The Reception</h3>
+        <p>
+            Baldo Residence<br>
+            Mimbunga, Gingoog City
+        </p>
+    </div>
+
+</section>
+
+
+<!-- ===== PRINCIPAL SPONSORS ===== -->
+
+<section class="sponsors-section">
+
+    <h2 class="section-heading">With Our Gratitude</h2>
+
+    <p class="section-subtitle">Our Principal Sponsors</p>
+
+    <div class="sponsors-list">
+
+        <div class="sponsor-name">Bernard M. Maputi</div>
+        <div class="sponsor-name">Orencio M. Sano Sr.</div>
+        <div class="sponsor-name">Elmer Vicente</div>
+        <div class="sponsor-name">Jessica C. Genalo</div>
+        <div class="sponsor-name">Faustino Galupo</div>
+        <div class="sponsor-name">Milquides Guno</div>
+        <div class="sponsor-name">Azuceno Vicente</div>
+        <div class="sponsor-name">Rita Vicente</div>
+        <div class="sponsor-name">Romel Maslog</div>
+        <div class="sponsor-name">Teresita Bactong</div>
+
+    </div>
+
+</section>
+
+
+<!-- ===== WEDDING GIFT ===== -->
+
+<section class="gift-section">
+
+    <h2 class="section-heading">Gasa nga Gikan sa Kasingkasing</h2>
+
+    <div class="gift-message">
+
+        <p>
+            Nasabtan namo nga usahay dili sayon ang pagpili og regalo,
+            labi na kung gusto nato nga mapuslan ug makapalipay sa makadawat.
+        </p>
+
+        <p>
+            Busa, kung naghunahuna mo unsay angay iregalo kanamo,
+            gusto lang namo ipahibalo nga ang cash gift welcome usab kaayo.
+            Dako kini nga tabang para sa among mga plano ug sa among pagsugod puhon.
+        </p>
+
+        <p>
+            Apan labaw sa tanan, ang inyong presensya ug pagpakigbahin
+            niining espesyal nga adlaw mao na ang regalo nga among labing gipangandoy.
+        </p>
+
+        <p>
+            <strong>Daghang salamat sa inyong gugma ug pagpakita og suporta!</strong>
+        </p>
+
+    </div>
+
+    <div class="gift-option">
+        <h3>♡ Bank Transfer</h3>
+        <p>Account details to follow.</p>
+    </div>
+
+    <div class="gift-option">
+        <h3>♡ GCash</h3>
+        <p>Account details to follow.</p>
+    </div>
+
+</section>
+
+<script>
+
+const song = document.getElementById('ourSong');
+
+const vinyl = document.querySelector('.vinyl-record');
+
+const playButton = document.querySelector('.play-song-btn');
+
+function toggleSong(){
+
+    if(song.paused){
+
+        song.play();
+
+        vinyl.classList.add('spinning');
+
+        playButton.innerHTML = '⏸ Pause Our Song';
+
+    }else{
+
+        song.pause();
+
+        vinyl.classList.remove('spinning');
+
+        playButton.innerHTML = '▶ Play Our Song';
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
