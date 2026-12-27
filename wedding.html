@@ -228,20 +228,39 @@ h1 {
     border:5px solid #DDE5D6;
 }
 
-.play-song-btn{
-    background:#5E7059;
-    color:white;
-    border:none;
-    border-radius:30px;
-    padding:12px 25px;
-    font-size:16px;
-    cursor:pointer;
-    margin-top:15px;
-    letter-spacing:1px;
+.play-song-btn {
+    background: #5E7059;
+    color: white;
+    border: 2px solid #E2E8D9;
+    border-radius: 35px;
+    padding: 16px 34px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+    letter-spacing: 1.5px;
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.18);
+    animation: songPulse 2.5s ease-in-out infinite;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.play-song-btn:hover{
-    background:#4d5d49;
+.play-song-btn:hover {
+    background: #465344;
+    transform: scale(1.05);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.22);
+}
+
+.play-song-btn:active {
+    transform: scale(0.97);
+}
+
+@keyframes songPulse {
+    0%, 100% {
+        box-shadow: 0 5px 14px rgba(0, 0, 0, 0.18);
+    }
+    50% {
+        box-shadow: 0 5px 20px rgba(94, 112, 89, 0.38);
+    }
 }
 
 .spinning{
@@ -298,20 +317,20 @@ h1 {
 
 .details-card h3 {
     font-family: Georgia, serif;
-    font-size: 21px;
-    margin: 10px 0;
+    font-size: 27px;
+    margin: 12px 0 18px;
     color: #5E7059;
 }
 
 .details-card p {
-    font-size: 15px;
-    line-height: 1.8;
-    color: #62695C;
+    font-size: 20px;
+    line-height: 1.7;
+    color: #465344;
 }
 
 .details-date {
     font-family: Georgia, serif;
-    font-size: 25px;
+    font-size: 28px;
     letter-spacing: 2px;
     margin-bottom: 30px;
 }
@@ -619,7 +638,7 @@ body {
 
 /* Small subtitles */
 .section-subtitle {
-    font-size: 14px;
+    font-size: 18px;
     line-height: 1.7;
 }
 
